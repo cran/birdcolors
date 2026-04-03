@@ -1,0 +1,14 @@
+4cbacb94cb2d90e8f25f22cb8cbde6d7 *DESCRIPTION
+4e83c08ad901baf063f657f1639466b8 *LICENSE
+0fa59b79fefa4bf906b0ec976eeeac4d *NAMESPACE
+b067adf85c504df48465c96851081ecb *NEWS.md
+b456b5473e602bf04c2245bd24f557a2 *R/base_colors.R
+7fe34f50c08d292b4a559180ab68e071 *README.md
+c83db339909fb8fd324f2d4d037c1778 *inst/CITATION
+8bffc552f0daf3ce74ab110a49812e21 *man/bird_colors.Rd
+1ccfebcd08ad870704b148335fd1f534 *man/bird_menu.Rd
+6a425f990997be865b1e4e5eb053f34a *man/bird_palette_visualizer.Rd
+6b6d2445c28d905e84d250b6cd4d8acb *man/bird_search.Rd
+a0640a88ec259b977625e67204182d57 *man/leaderboard.Rd
+530eccc528752e38d305613ea3fcc83b *man/scale_color_bird.Rd
+77fd1cf81921581b0e3ba367356c70bc *man/scale_fill_bird.Rd
